@@ -7,7 +7,7 @@
   </tr>
   <tr>
     <td width="100"><b>Blog</b></td>
-    <td><a href="https://www.uttamapaksa.me">https://www.uttamapaksa.me</a></td>
+    <td><a href="https://www.uttamapaksa.com">https://www.uttamapaksa.me</a></td>
   </tr>
 </table>
 
